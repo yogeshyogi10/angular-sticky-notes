@@ -1,0 +1,64 @@
+/* Container for form and notes */
+.note-form {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+}
+
+.note-form input,
+.note-form textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  font-family: sans-serif;
+  resize: none;
+}
+
+.add-button {
+  padding: 10px;
+  background-color: #ffeb3b;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Container that holds the notes */
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* Individual sticky note style */
+.note {
+  width: 200px;
+  min-height: 150px;
+  padding: 15px;
+  background-color: #fff9c4;
+  border: 1px solid #f0e68c;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+.delete-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  line-height: 20px;
+  text-align: center;
+  font-size: 14px;
+}

@@ -1,0 +1,15 @@
+<div class="note-form">
+  <input [(ngModel)]="newNote.title" placeholder="Title" />
+  <textarea [(ngModel)]="newNote.content" placeholder="Your note..."></textarea>
+  <button (click)="addNote()" class="add-button">➕ Add Note</button>
+  
+</div>
+
+
+
+<div class="notes-container">
+  <div *ngFor="let note of notes" class="note" [style.left.px]="note.x" [style.top.px]="note.y" [style.background]="note.color" >
+    <strong>{{ note.title }}</strong>
+    <p>{{ note.content }}</p>
+  </div>
+</div>
